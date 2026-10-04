@@ -1,0 +1,76 @@
+a,b,k,overlap
+followers,PageRank,10,5
+followers,PageRank,50,28
+followers,PageRank,100,60
+followers,PageRank,500,312
+followers,PageRank,1000,633
+followers,betweenness,10,2
+followers,betweenness,50,13
+followers,betweenness,100,33
+followers,betweenness,500,186
+followers,betweenness,1000,355
+followers,betweenness A,10,2
+followers,betweenness A,50,15
+followers,betweenness A,100,31
+followers,betweenness A,500,179
+followers,betweenness A,1000,358
+followers,betweenness B,10,2
+followers,betweenness B,50,12
+followers,betweenness B,100,31
+followers,betweenness B,500,176
+followers,betweenness B,1000,354
+followers,accounts followed,10,2
+followers,accounts followed,50,6
+followers,accounts followed,100,23
+followers,accounts followed,500,163
+followers,accounts followed,1000,355
+PageRank,betweenness,10,3
+PageRank,betweenness,50,17
+PageRank,betweenness,100,30
+PageRank,betweenness,500,181
+PageRank,betweenness,1000,342
+PageRank,betweenness A,10,4
+PageRank,betweenness A,50,16
+PageRank,betweenness A,100,30
+PageRank,betweenness A,500,173
+PageRank,betweenness A,1000,344
+PageRank,betweenness B,10,3
+PageRank,betweenness B,50,16
+PageRank,betweenness B,100,26
+PageRank,betweenness B,500,173
+PageRank,betweenness B,1000,343
+PageRank,accounts followed,10,2
+PageRank,accounts followed,50,4
+PageRank,accounts followed,100,7
+PageRank,accounts followed,500,75
+PageRank,accounts followed,1000,192
+betweenness,betweenness A,10,7
+betweenness,betweenness A,50,39
+betweenness,betweenness A,100,70
+betweenness,betweenness A,500,390
+betweenness,betweenness A,1000,851
+betweenness,betweenness B,10,8
+betweenness,betweenness B,50,35
+betweenness,betweenness B,100,72
+betweenness,betweenness B,500,399
+betweenness,betweenness B,1000,844
+betweenness,accounts followed,10,6
+betweenness,accounts followed,50,15
+betweenness,accounts followed,100,24
+betweenness,accounts followed,500,145
+betweenness,accounts followed,1000,381
+betweenness A,betweenness B,10,6
+betweenness A,betweenness B,50,24
+betweenness A,betweenness B,100,43
+betweenness A,betweenness B,500,298
+betweenness A,betweenness B,1000,720
+betweenness A,accounts followed,10,5
+betweenness A,accounts followed,50,14
+betweenness A,accounts followed,100,25
+betweenness A,accounts followed,500,147
+betweenness A,accounts followed,1000,396
+betweenness B,accounts followed,10,5
+betweenness B,accounts followed,50,15
+betweenness B,accounts followed,100,23
+betweenness B,accounts followed,500,146
+betweenness B,accounts followed,1000,394

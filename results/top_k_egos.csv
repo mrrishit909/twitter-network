@@ -1,0 +1,31 @@
+measure,k,egos
+followers,10,4
+followers,50,9
+followers,100,12
+followers,500,47
+followers,1000,84
+PageRank,10,3
+PageRank,50,7
+PageRank,100,8
+PageRank,500,32
+PageRank,1000,60
+betweenness,10,0
+betweenness,50,5
+betweenness,100,11
+betweenness,500,108
+betweenness,1000,301
+betweenness A,10,0
+betweenness A,50,6
+betweenness A,100,13
+betweenness A,500,114
+betweenness A,1000,324
+betweenness B,10,0
+betweenness B,50,3
+betweenness B,100,8
+betweenness B,500,123
+betweenness B,1000,330
+accounts followed,10,0
+accounts followed,50,0
+accounts followed,100,0
+accounts followed,500,176
+accounts followed,1000,371

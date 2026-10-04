@@ -1,0 +1,16 @@
+a,b,spearman
+followers,PageRank,0.8746942227410509
+followers,betweenness,0.7122001498550828
+followers,betweenness A,0.7040453774778552
+followers,betweenness B,0.7038981465225103
+followers,accounts followed,0.726960235572493
+PageRank,betweenness,0.6531828882181264
+PageRank,betweenness A,0.646394125416132
+PageRank,betweenness B,0.6465674389139383
+PageRank,accounts followed,0.5710580917657517
+betweenness,betweenness A,0.9827533100420677
+betweenness,betweenness B,0.9849033076920659
+betweenness,accounts followed,0.7295027621518573
+betweenness A,betweenness B,0.9598577751137829
+betweenness A,accounts followed,0.7202740828484792
+betweenness B,accounts followed,0.7190288084552386

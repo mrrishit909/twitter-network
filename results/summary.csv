@@ -1,0 +1,8 @@
+key,value
+accounts,81306
+follow_edges,1768135
+egos,973
+pagerank_top100_in_degree_overlap,60
+betweenness_A_B_top100_overlap,43
+top100_followers_following_fewer_than_10,8
+top100_followers_with_betweenness_rank_over_1000,23

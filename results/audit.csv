@@ -1,0 +1,25 @@
+check,value
+lines in the combined file,2420766.0
+distinct follow pairs,1768149.0
+repeated lines (pairs listed more than once),652617.0
+distinct accounts that follow themselves,14.0
+follow edges kept,1768135.0
+accounts,81306.0
+ego networks,973.0
+distinct edges in the ego files,1667885.0
+edges in the combined file but in no ego file,100264.0
+"of them, edges from an ego",100264.0
+ego-to-alter pairs the ego files imply,128200.0
+of them present in the combined file,128200.0
+fewest alters of an ego,5.0
+median alters of an ego,133.0
+most alters of an ego,247.0
+mean accounts followed by an ego,137.57142857142858
+mean accounts followed by anyone else,20.343793957651275
+mean followers of an ego,73.0513874614594
+mean followers of anyone else,21.12526607994224
+accounts that follow nobody in the sample,11211.0
+accounts nobody in the sample follows,1.0
+weakly connected components,1.0
+strongly connected components,12248.0
+largest strongly connected component,68413.0

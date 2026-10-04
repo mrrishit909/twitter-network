@@ -1,0 +1,21 @@
+key,value
+undirected edges,1342296.0
+reciprocated share of follow edges,0.48168154580956773
+density of the undirected graph,0.0004061050984278118
+average clustering coefficient,0.5653114686120824
+triangles,13082506.0
+closed share of connected triples,0.17057220890342062
+mean followers (in-degree),21.746673062258626
+median followers,8.0
+most followers,3383.0
+most followed by one account,1205.0
+share of follow edges pointing at the top 1% most followed,0.1894606463872951
+share pointing at the 10 most followed,0.013988185291281492
+accounts with 100 or more followers,2825.0
+accounts with exactly one follower,10217.0
+undirected distance: mean from 40 pivots,3.760873562511531
+undirected distance: 90th percentile,5.0
+undirected distance: longest seen,7.0
+directed: share of accounts a pivot reaches,0.8499790910768095
+directed distance: mean over reached,4.848731795585287
+directed distance: longest seen,10.0
