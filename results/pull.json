@@ -1,0 +1,16 @@
+{
+  "pulled": "2026-10-03",
+  "page": "https://snap.stanford.edu/data/ego-Twitter.html",
+  "files": {
+    "twitter_combined.txt.gz": {
+      "url": "https://snap.stanford.edu/data/twitter_combined.txt.gz",
+      "bytes": 10621918,
+      "sha256": "d9f99b0e6a53b9204b8c215f41b3c10fb99a1e1e783858c012b06d0d3d4bd129"
+    },
+    "twitter.tar.gz": {
+      "url": "https://snap.stanford.edu/data/twitter.tar.gz",
+      "bytes": 22339604,
+      "sha256": "5ed7b52a8013a1a1d43301a5414dfcb844e50cb4e2fb8dc801a7bef399552bb0"
+    }
+  }
+}
